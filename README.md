@@ -49,3 +49,19 @@ pip install -r requirements.txt
 ```
 delete the libraries and files beforehand so you do not install unnecessary packages.
 
+## Data
+
+### Fungitastic
+[Kaggle](https://www.kaggle.com/datasets/picekl/fungitastic)
+The tabular metadata includes 30+ columns combining taxonomy (scientificName, kingdom, phylum, class), substrate/location fields (metaSubstrate, region, district, biogeographicalRegion), elevation, and multi-word descriptive fields like habitat (such as "Mixed woodland (with coniferous and deciduous...").
+
+### Palmer Penguins
+
+A clean 344-row ecological dataset dominated by numeric measurements (bill_length_mm, bill_depth_mm, flipper_length_mm, body_mass_g, and year) paired with categorical variables like species, island, and sex
+
+
+
+## Sources
+
+[1] https://www.geeksforgeeks.org/data-analysis/exploratory-data-analysis-in-python/   
+[2] https://github.com/mcnakhaee/palmerpenguins  
